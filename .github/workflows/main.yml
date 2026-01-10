@@ -2,17 +2,18 @@ name: My CICD Pipeline in github actions
 
 on:
   push:
-   branches: main
+   branches:
+     - main
 
 jobs:
   build:
-   runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
 
-   steps:
+    steps:
      - uses: actions/checkout@v4
 
      - name: my first step
        run: |
-        echo"this is cicd dem"
+        echo "this is cicd dem"
         uname -a
         
